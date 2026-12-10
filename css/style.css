@@ -51,6 +51,10 @@ section { padding: 72px 0; }
 /* Team */
 .team .avatar { width: 72px; height: 72px; border-radius: 50%; background: var(--navy); color: var(--accent); display: grid; place-items: center; font-weight: 700; font-size: 22px; margin-bottom: 16px; }
 
+/* About photo */
+.about-photo { padding-bottom: 0; }
+.about-photo img { width: 100%; height: auto; max-height: 520px; object-fit: cover; object-position: center top; border-radius: var(--radius); }
+
 /* Contact */
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
 form label { display: block; font-weight: 600; margin: 16px 0 6px; }
